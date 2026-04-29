@@ -1,0 +1,5 @@
+streamlit
+polars
+numpy
+matplotlib
+pyarrow
